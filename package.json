@@ -1,0 +1,21 @@
+{
+  "name": "daily-interview-agent",
+  "version": "1.0.0",
+  "description": "An agent that emails me one React/TypeScript interview question a day",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "local": "node --env-file=.env --import tsx src/index.ts",
+    "dry-run": "DRY_RUN=true node --env-file=.env --import tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0",
+    "resend": "^4.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

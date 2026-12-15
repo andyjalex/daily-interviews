@@ -1,0 +1,32 @@
+name: Daily interview question
+
+on:
+  schedule:
+    - cron: "37 7 * * *" # 07:37 UTC every day (08:37 in BST)
+  workflow_dispatch: # adds a "Run workflow" button for testing
+
+permissions:
+  contents: write # so it can commit history.json
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm start
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+      - name: Save history
+        run: |
+          git config user.name "interview-agent"
+          git config user.email "actions@github.com"
+          git add history.json
+          git diff --staged --quiet || git commit -m "Add today's question to history"
+          git push
