@@ -2,5 +2,9 @@
   {
     "date": "2026-12-15",
     "title": "Type an orders API response with a discriminated union and generic fetch helper"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Replace `any` in product helpers with utility types and generics"
   }
 ]
