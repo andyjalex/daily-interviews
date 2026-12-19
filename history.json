@@ -10,5 +10,9 @@
   {
     "date": "2026-12-17",
     "title": "Speed up a meeting-room agenda builder with Map and Set"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Fix a laggy, racy product search box"
   }
 ]
