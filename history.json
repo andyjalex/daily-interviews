@@ -18,5 +18,9 @@
   {
     "date": "2026-12-21",
     "title": "Speed up an order summary builder with Set and Map lookups"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Make a booking form validator type-safe with generics and mapped types"
   }
 ]
