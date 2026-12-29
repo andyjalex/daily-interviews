@@ -34,5 +34,9 @@
   {
     "date": "2026-12-28",
     "title": "Speed up a basket recommendations filter with Set and Map lookups"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Type a booking webhook dispatcher with Extract and mapped types"
   }
 ]
